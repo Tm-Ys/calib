@@ -1,0 +1,15 @@
+[project]
+name = "calib"
+version = "0.1.0"
+description = "Camera intrinsic + Camera-LiDAR extrinsic calibration from ROS bag export"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "opencv-contrib-python>=4.9",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "open3d>=0.18",
+]
+
+[tool.uv]
+package = false

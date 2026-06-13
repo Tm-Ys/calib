@@ -1,0 +1,13 @@
+# 数据 (ROS bag 导出, ~7.5GB, 不入库)
+test2/
+
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时/系统文件
+*.tmp
+.DS_Store
+Thumbs.db
